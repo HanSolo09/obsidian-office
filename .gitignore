@@ -12,3 +12,17 @@
 !/90-系统/模板/
 /90-系统/模板/*
 !/90-系统/模板/日记模板.md
+!/update.ps1
+!/更新工作台.bat
+!/回退工作台.bat
+!/config.example.json
+!/managed.json
+!/.gitattributes
+!/tests/
+/tests/*
+!/tests/update.tests.ps1
+!/.github/
+/.github/*
+!/.github/workflows/
+/.github/workflows/*
+!/.github/workflows/windows.yml
