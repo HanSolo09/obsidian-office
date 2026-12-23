@@ -31,3 +31,14 @@
 /90-系统/组件/*
 !/90-系统/组件/project.js
 !/tests/project.test.cjs
+!/90-系统/组件/calendar.js
+!/calendar/
+/calendar/*
+!/calendar/sync.py
+!/calendar/views.py
+!/calendar/task.ps1
+!/calendar/config.example.json
+!/calendar/README.md
+!/tests/calendar.test.cjs
+!/tests/test_calendar.py
+/80-数据/

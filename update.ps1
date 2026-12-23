@@ -74,7 +74,7 @@ function Get-OfficeVault {
 
 function Get-OfficeFile([string]$Root, [string]$Relative) {
     # 约束同样应用于恢复清单。不得写入日记、插件配置或任意子目录。
-    if (($Relative -cne '90-系统/组件/project.js' -and $Relative -cnotmatch '\A(?:00-工作台|90-系统/模板)/[\p{L}0-9_][\p{L}\p{N} _·-]*\.md\z') -or
+    if (($Relative -cne '90-系统/组件/project.js' -and $Relative -cne '90-系统/组件/calendar.js' -and $Relative -cnotmatch '\A(?:00-工作台|90-系统/模板)/[\p{L}0-9_][\p{L}\p{N} _·-]*\.md\z') -or
         $Relative -match '/(CON|PRN|AUX|NUL|COM[0-9]|LPT[0-9]) *\.md$') {
         throw "清单路径不允许：$Relative"
     }

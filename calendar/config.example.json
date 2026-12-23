@@ -1,0 +1,12 @@
+{
+  "vault": "D:\\MyObsidian",
+  "cli": "D:\\Tools\\calendar-cli.exe",
+  "intervalMinutes": 15,
+  "pastWeeks": 1,
+  "futureWeeks": 1,
+  "maxResults": 500,
+  "timeoutSeconds": 45,
+  "detailLimit": 30,
+  "listArgs": ["calendar", "list", "--start", "{start}", "--end", "{end}", "--max", "{max}"],
+  "getArgs": ["calendar", "get", "--item-id", "{id}", "--body-type", "Text"]
+}
