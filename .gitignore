@@ -26,3 +26,8 @@
 !/.github/workflows/
 /.github/workflows/*
 !/.github/workflows/windows.yml
+!/90-系统/模板/专项模板.md
+!/90-系统/组件/
+/90-系统/组件/*
+!/90-系统/组件/project.js
+!/tests/project.test.cjs
