@@ -158,7 +158,9 @@ function Restore-OfficeFiles([string]$Folder) {
 function Install-OfficeFiles([string]$Version) {
     $manifest = Join-Path $Repo 'managed.json'
     Assert-OfficePlain $manifest
-    $paths = @(Read-OfficeJson $manifest)
+    # Windows PowerShell 5.1 把 JSON 数组作为一个管道对象返回。
+    $parsed = Read-OfficeJson $manifest
+    $paths = @($parsed)
     if (!$paths.Count) { throw '更新清单为空。' }
     $files = @()
     $seen = @{}

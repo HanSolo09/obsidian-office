@@ -70,7 +70,7 @@ try {
     Invoke-TestUpdate
     Assert-Equal @(Get-ChildItem $backups -Directory).Count 1 'no-op'
     $manifest=Join-Path $source 'managed.json'
-    $paths=@([IO.File]::ReadAllText($manifest)|ConvertFrom-Json)
+    $paths=[IO.File]::ReadAllText($manifest)|ConvertFrom-Json
     $paths+='00-工作台/测试模块.md'
     [IO.File]::WriteAllText($manifest,(ConvertTo-Json $paths))
     [IO.File]::WriteAllText((Join-Path $source $page),'release-2')
